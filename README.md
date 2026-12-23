@@ -5,12 +5,15 @@ PowerShell 7 modul pro práci s [Clockify API](https://docs.clockify.me/). Umož
 ## Požadavky
 
 - PowerShell 7+
-- Clockify API klíč (Clockify → Profile settings → API → Generate)
+- Clockify API klíč (Clockify → Preferences → Advanced → Manage API keys) (https://app.clockify.me/manage-api-keys)
+
+## Omezení
+- free účty mají omezení na Clockify API na 30req/hodina
 
 ## Instalace
-
+- V powershell 7+ modul nakopírujte do C:\Program Files\PowerShell\7\Modules\ClockifyApi\1.0.0
 ```powershell
-Import-Module .\Clockify.psm1
+Import-Module Clockify.psm1 -force
 ```
 
 (Název souboru upravte podle toho, jak modul uložíte.)

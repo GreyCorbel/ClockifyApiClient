@@ -12,7 +12,7 @@
     Author = 'L. Mokry'
 
     # Název společnosti nebo autora
-    CompanyName = 'Nezávislý vývoj'
+    CompanyName = 'GC'
 
     # Autorská práva
     Copyright = '(c) 2026. Všechna práva vyhrazena.'
